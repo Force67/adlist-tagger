@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+secret.txt
+.known_hosts
+/dist
+/config
